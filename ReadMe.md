@@ -1,6 +1,4 @@
-> this will be the main repo to build the #products and connecting the database with the help
-> Drizzle ORM and We can learn what ORMs really do in here as well
+Test Pocketsflow subscription with webhooks and  APi from here.
+Register webhook URl, API_KEY and _id of product in the product page.
 
-#this is going to change how I am going to make things happen in the
-near furture tooo. going to be ballistic llol.
-# subscriptions---pocketsflow
+Test all the webhook endpoints from here for the same
