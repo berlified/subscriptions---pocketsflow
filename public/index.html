@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test checkout</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Subscription checkout test</h1>
+      <p class="muted">
+        One product only — opens Pocketsflow hosted checkout (needs
+        <code>POCKETSFLOW_API_KEY</code> on the server).
+      </p>
+    </header>
+
+    <main class="layout" style="grid-template-columns: 1fr; max-width: 520px">
+      <section class="card">
+        <p style="margin: 0 0 1rem; color: #c4c7cc">
+          Product / subscription id:
+          <code style="color: #e8eaed">69d2705f14fbbb32e39aab14</code>
+        </p>
+        <a class="buy" href="/buy/69d2705f14fbbb32e39aab14" style="display: inline-block"
+          >Buy — go to checkout</a
+        >
+      </section>
+    </main>
+  </body>
+</html>
